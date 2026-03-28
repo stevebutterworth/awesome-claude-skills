@@ -128,6 +128,9 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 
+| **[GovPing](https://github.com/changeflowhq/govping-skill)** | Free regulatory intelligence — search 27,000+ government regulatory changes across FDA, SEC, OSHA, EPA, and 2,000+ sources. ORCA format, no API key. |
+| **[Changeflow](https://github.com/changeflowhq/changeflow-skill)** | AI-powered web monitoring — track any website, search changes, create sources, get structured change intelligence. |
+
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
